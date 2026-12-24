@@ -31,7 +31,7 @@ if (openInviteButton && inviteScreen) {
 // BIRTHDAY COUNTDOWN
 // Target: Sunday, 30 October 2026 at 5:00 PM (17:00)
 // ===================================================
-const birthdayDate = new Date("2026-10-30T17:00:00");
+const birthdayDate = new Date("2026-12-29T17:00:00");
 
 function updateCountdown() {
     const now = new Date().getTime();
